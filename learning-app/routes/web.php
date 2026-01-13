@@ -1,5 +1,6 @@
 <?php
 
+// ini untuk buat rute baru
 use Illuminate\Support\Facades\Route;
 use Inertia\Inertia;
 use Laravel\Fortify\Features;
